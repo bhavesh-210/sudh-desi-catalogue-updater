@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+output/
+out/
+# input sheets are Sudh Desi's data, not committed
+data/*.xls
+data/*.xlsx
